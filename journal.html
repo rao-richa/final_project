@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Travel Journal | The Same Travel Co.</title>
+
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+        <h1>THE SAME TRAVEL CO.</h1>
+    
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="journal.html" aria-current="page">Travel Journal</a></li>
+                <li><a href="planner.html">My Travel Planner</a></li>
+            </ul>
+        </nav>
+    </header>
+
+     <main id="main-content">
+        <section class="hero journal-hero">
+            <div class="hero-content">
+            <h2>Stories Worth Sharing</h2>
+            <p>Every journey has a story. Discover travel experiences, explore hidden gems and get inspired by adventures shared by travellers around the world.</p>
+            </div>
+        </section>
+
+        <section class="featured-stories">
+            <h2>Featured Travel Stories</h2>
+            <p>Little moments, special places and stories that make every journey unique. Explore this week's featured travel experiences!</p>
+            <div class="story-container">
+                <article class="story-card">
+                        <img src="images/vietnam-story.jpg" alt="Lanterns lighting up the streets of Hoi An, Vietnam">
+                        <div class="story-content">
+                            <span>VIETNAM</span>
+                            <h3>A Night Among the Lanterns</h3>
+                            <p>A special evening exploring the beautiful streets of Hoi An</p>
+                            <button type="button" data-dialog="vietnam-story">Read Story</button>
+                        </div>
+                </article>
+                <article class="story-card">
+                        <img src="images/thailand-story.jpg" alt="The iconic Thailand floating market">
+                        <div class="story-content">
+                            <span>THAILAND</span>
+                            <h3>A Morning at the Floating Market</h3>
+                            <p>Discovering local food, colourful markets and everyday life.</p>
+                            <button type="button" data-dialog="thailand-story">Read Story</button>
+                        </div>
+                </article>
+                <article class="story-card">
+                        <img src="images/turkey-story.jpg" alt="Hot air balloons filling the skies of Cappadocia, Turkey">
+                        <div class="story-content">
+                            <span>TURKEY</span>
+                            <h3>Sunrise above Cappadocia</h3>
+                            <p>A magical morning watching hot air balloons fill the sky</p>
+                            <button type="button" data-dialog="turkey-story">Read Story</button>
+                        </div>
+                </article>
+                </div>
+        </section>
+
+        <section class="story-overlays">
+            <dialog id="vietnam-story">
+                 <h2>A Night Among the Lanterns</h2>
+                 <p>Walking through the streets of Hoi An at night feels like stepping into another world. 
+                    Colourful lanterns light up the old town, little shops line the streets and the river reflects the beautiful lights.</p>
+                <p>One of the most memorable experiences is taking a lantern boat ride along the river and enjoying the peaceful atmosphere.</p>
+                <h3>Travel Tip</h3>
+                <p>Visit Hoi An Ancient Town in the evening to experience the lanterns at their best.</p>
+                <form method="dialog">
+                    <button type="submit">Close Story</button>
+                </form>
+            </dialog>
+        
+            <dialog id="thailand-story">
+                 <h2>A Morning at the Floating Market</h2>
+                 <p>Thailand's floating markets offer a glimpse into local life. Colourful boats carry fresh fruit, snacks and delicious food along the canals.</p>
+                 <p>Exploring the market, trying local treats and watching the busy surroundings can become a memorable part of any trip</p>
+                <h3>Travel Tip</h3>
+                <p>Visit early in the morning to enjoy the market atmosphere and try some freshly prepared local snacks.</p>
+                <form method="dialog">
+                    <button type="submit">Close Story</button>
+                </form>
+            </dialog>
+
+            <dialog id="turkey-story">
+                 <h2>Sunrise Above Cappadocia</h2>
+                 <p>Cappadocia is famous for its unusual rock formations and beautiful landscapes. 
+                    One of its most memorable sights is watching hot air balloons rise into the sky at sunrise.</p>
+                 <p>The colourful balloons floating above the valleys create a beautiful view that is hard to forget.</p>
+                <h3>Travel Tip</h3>
+                <p>Find a viewpoint early in the morning to enjoy the sunrise and see the balloons.</p>
+                <form method="dialog">
+                    <button type="submit">Close Story</button>
+                </form>
+            </dialog>
+        </section>
+
+        <section class="share-story">
+            <h2>Make your Story Featured!</h2>
+            <p>Have a travel story worth sharing? We would love to hear about your adventures!</p>
+            <p>Share your favourite travel memories, hidden gems, food discoveries and photos with us. 
+                Your story could be featured in our weekly travel journal and inspire someone else's next adventure.</p>
+            <a href="mailto:thesametravelco@gmail.com?subject=My%20Travel%20Story" class="button">Share Your Story</a>
+        </section>
+
+     <footer>
+    <div>
+        <h2>The Same Travel Co.</h2>
+        <p>Collect places. Plan adventures. Make memories.</p>
+    </div>
+
+    <div>
+        <h2>Explore</h2>
+        <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="journal.html">Travel Journal</a></li>
+                <li><a href="planner.html">My Travel Planner</a></li>
+            </ul>
+    </div>
+
+    <div>
+        <h2>Travel inspiration</h2>
+        <p>Discover new destinations, plan your adventures and make memories.</p>
+    </div>
+    <p>&copy; <span id="year"></span> The Same Travel Co. All rights reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

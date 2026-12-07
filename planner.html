@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>My Travel Planner | The Same Travel Co.</title>
+
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+        <h1>THE SAME TRAVEL CO.</h1>
+    
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="journal.html">Travel Journal</a></li>
+                <li><a href="planner.html" aria-current="page">My Travel Planner</a></li>
+            </ul>
+        </nav>
+    </header>
+     <main id="main-content">
+        <section class="hero planner-hero">
+            <div class="hero-content">
+            <h2>My Travel Planner</h2>
+            <p> Plan your trips, save places you want to visit and keep track of your travel plans.
+                Everything you need for your next adventure in one place!
+            </p>
+            </div>
+            </section>
+
+             <section class="bucket-list">
+            <h2>Places I want to Visit</h2>
+            <p> Some places are planned, some are just dreams. Here's where your next adventure begins!
+            </p>
+        
+        <form id="destination-form">
+            <label for="destination">Add a destination</label>
+            <input type="text" id="destination" name="destination" placeholder="Enter a place you want to visit">
+
+            <button type="submit">Add Destination</button>
+        </form>
+        
+        <ul id="destination-list">
+            <li>Cappadocia, Turkey</li>
+            <li>Ubud, Bali</li>
+            <li>Nusa Penida, Bali</li>
+            <li>Istanbul, Turkey</li>
+        </ul>
+            </section>
+
+        
+        <section class="itinerary">
+            <h2>Plan your day</h2>
+            <p>Add activities and places you want to explore during your trip.</p>
+        
+            <h3>Vietnam (Recent trip) </h3>
+
+            <div class="itinerary-day">
+                <h4>Ho Chi Minh city</h4>
+                <img src="images/ho-chi-minh.jpg" alt="Ben Thanh market">
+                <ul>
+                    <li>Ben Thanh Market</li>
+                    <li>Cu Chi Tunnels</li>
+                </ul>
+            </div>
+
+            <div class="itinerary-day">
+                <h4>Hoi An</h4>
+                <img src="images/hoi-an.jpg" alt="Hoi An Ancient town ">
+                <ul>
+                    <li>Ancient Town</li>
+                    <li>Coconut Boat Ride</li>
+                </ul>
+            </div>
+            
+            <div class="itinerary-day">
+                <h4>Ha Long Bay</h4>
+                <img src="images/ha-long-bay.jpg" alt="Kayaks inside a cave in Halong bay">
+                <ul>
+                    <li>Overnight cruise</li>
+                    <li>Ti Top Island</li>
+                </ul>
+            </div>
+
+            <div class="itinerary-day">
+                <h4>Hanoi</h4>
+                <img src="images/hanoi.jpg" alt="The famous train street of Hanoi">
+                <ul>
+                    <li>Train Street</li>
+                    <li>Water Puppet Show</li>
+                </ul>
+            </div>
+        
+            <h3>Add an activity</h3>
+            <form id="activity-form">
+            <label for="activity">Activity or place</label>
+            <input type="text" id="activity" name="activity" placeholder="Enter an Activity">
+            <button type="submit">Add Activity</button>
+            </form>
+            <ul id="activity-list"></ul>
+        </section>
+
+        <section class="travel-checklist">
+            <h2>Get Ready for your trip</h2>
+            <p> Make sure you're ready for your next adventure! Use this checklist to keep track of your travel essentials. </p>
+            <h3>Travel Essentials</h3>
+
+            <ul>
+                <li>
+                    <input type="checkbox" id="flights">
+                    <label for="flights">Book flights</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="hotel">
+                    <label for="hotel">Reserve accommodation</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="passport">
+                    <label for="passport">Check passport and visa</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="insurance">
+                    <label for="insurance">Arrange travel insurance</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="currency">
+                    <label for="currency">Exchange currency</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="packing">
+                    <label for="packing">Pack your bags</label>
+                </li>
+                <li>
+                    <input type="checkbox" id="apps">
+                    <label for="apps">Download relevant travel apps</label>
+                </li>
+            </ul>
+        </section>
+     </main>
+
+     <footer>
+    <div>
+        <h2>The Same Travel Co.</h2>
+        <p>Collect places. Plan adventures. Make memories.</p>
+    </div>
+
+    <div>
+        <h2>Explore</h2>
+        <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="journal.html">Travel Journal</a></li>
+                <li><a href="planner.html">My Travel Planner</a></li>
+            </ul>
+    </div>
+
+    <div>
+        <h2>Travel inspiration</h2>
+        <p>Discover new destinations, plan your adventures and make memories.</p>
+    </div>
+    <p>&copy; <span id="year"></span> The Same Travel Co. All rights reserved.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
