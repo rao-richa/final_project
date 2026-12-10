@@ -40,3 +40,43 @@ storyButtons.forEach(function(button) {
         }
     });
 });
+const travelMatchForm = document.getElementById("travel-match-form");
+if (travelMatchForm){
+    travelMatchForm.addEventListener("submit", function(event){
+        event.preventDefault();
+        let mood = travelMatchForm.querySelector('input[name="travel-mood"]:checked').value;
+        let destinations = {
+            beach:{
+                name: "Bali",
+                image: "images/bali.jpg",
+                description: "Your perfect match is Bali! Enjoy beautiful beaches, tropical scenery, and relaxing island experiences."
+            },
+            food:{
+                name: "Thailand",
+                image: "images/thailand.jpg",
+                description: "Your perfect match is Thailand! Explore delicious street food, floating markets, and local flavors."
+            },
+            culture:{
+                name: "Turkey",
+                image: "images/turkey.jpg",
+                description: "Your perfect match is Turkey! Discover fascinating history, beautiful architecture, and rich culture."
+            },
+            adventure:{
+                name: "Vietnam",
+                image: "images/vietnam.jpg",
+                description: "Your perfect match is Vietnam! Explore beautiful landscapes, lively cities, and outdoor adventures."
+            }
+        };
+        document.getElementById("match-title").textContent =
+            "Your travel match is " + destinations[mood].name + "!";
+        
+        document.getElementById("match-image").src = destinations[mood].image;
+        document.getElementById("match-image").alt =
+        "A view of " + destinations[mood].name;
+
+        document.getElementById("match-description").textContent =
+            destinations[mood].description;
+
+        document.getElementById("travel-match-result").hidden = false;
+    });
+}
