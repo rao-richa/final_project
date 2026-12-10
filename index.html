@@ -81,7 +81,7 @@
             </article>
 
             <article class="destination-card">
-                <img src="images/turkey.jpg" alt="Scenic view of buildings in Istanbul,Turkey">
+                <img src="images/turkey.jpg" alt="Scenic view of buildings in Istanbul, Turkey">
                 <div class="card-content">
                     <h3>Turkey</h3> 
                     <p>Historic cities, stunning landscapes and rich culture.</p>
@@ -91,6 +91,43 @@
             </article>
 
         </div>
+        </section>
+        <section class="travel-match">
+            <div class="travel-match-content">
+                <h2>Find Your Travel Match</h2>
+                <p>Not sure where to go next? Answer one quick question and find a destination that matches your travel mood!</p>
+                <form id="travel-match-form">
+                    <fieldset>
+                        <legend>What kind of trip are you in the mood for?</legend>
+                        <label>
+                            <input type="radio" name="travel-mood" value="beach" required>
+                            Beach and relaxation
+                        </label>
+                         
+                        <label>
+                            <input type="radio" name="travel-mood" value="food">
+                            Food and markets
+                        </label>
+
+                         <label>
+                            <input type="radio" name="travel-mood" value="culture">
+                            Culture and history
+                        </label>
+
+                         <label>
+                            <input type="radio" name="travel-mood" value="adventure">
+                            Nature and adventure
+                        </label>
+                    </fieldset>
+
+                    <button type="submit">Discover My Destination</button>
+                </form>
+                <div id="travel-match-result" class="travel-match-result" hidden aria-live="polite">
+                    <h3 id="match-title"></h3>
+                    <img id="match-image" src="" alt="" class="match-image">
+                    <p id="match-description"></p>
+                </div>
+            </div>
         </section>
     </main>
     <footer>
